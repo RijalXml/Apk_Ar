@@ -1,0 +1,6 @@
+{
+  "name": "Spatial Quiz",
+  "description": "Spatial Computing 3D floating quiz app with real-time hand tracking and pinch interactions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
